@@ -33,4 +33,4 @@ switch (xp) {
 
 }
 
-console.log ("O nível da Herói" + heroi + "é " + nivel)
+console.log ("O Herói de nome" + heroi + "está no nível " + nivel)
